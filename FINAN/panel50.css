@@ -1,0 +1,45 @@
+/* Cactus Moda 5.0: fichas por código y control Shalom. */
+.mode50{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.mode50 button{background:#edf3e9!important;color:#2c5737!important;border:1px solid #d6e3d2!important;font-weight:750}
+.mode50 button[aria-pressed=true]{background:#286b18!important;color:white!important;border-color:#286b18!important}
+.scan50{background:#eaf3e8;border:1px solid #d7e6d2;border-radius:16px;padding:13px;margin-bottom:14px}
+.scan50 button{width:100%;background:#286b18!important;color:white!important}
+.scan50 p{margin:8px 0 0}
+.garment50{border:1px solid #d9e5d5;border-radius:18px;background:#fff;padding:14px;margin:14px 0;overflow-wrap:anywhere}
+.garment50 h3{font-size:19px;margin:8px 0}
+.garment50 .detail50{display:grid;grid-template-columns:minmax(98px,35%) 1fr;gap:14px;align-items:start}
+.photo50{width:100%;aspect-ratio:3/4;object-fit:contain;background:#eff3ec;border-radius:12px;border:1px solid #dde7d9;display:grid;place-items:center;overflow:hidden;color:#62745e;text-align:center;line-height:1.35;font-size:12px;padding:7px}
+.photo50 img{width:100%;height:100%;max-height:290px;object-fit:contain;border-radius:8px}
+.price50{font-size:clamp(24px,5vw,34px);font-weight:850;color:#286b18;letter-spacing:-.8px;display:block;margin:7px 0 0}
+.garment50 dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:14px;margin:12px 0}
+.garment50 dt{color:#68776e}.garment50 dd{margin:0;font-weight:650}
+.badge50{display:inline-block;border-radius:999px;padding:6px 10px;font-weight:750;font-size:12px;line-height:1.2}
+.s50-0{background:#edf0f4!important;color:#4b596a!important}.s50-1{background:#fff0d2!important;color:#8e5200!important}.s50-2{background:#e3efff!important;color:#235ba4!important}.s50-3{background:#e3f2df!important;color:#256426!important}
+.st5{background:#fff0d2!important;color:#8e5200!important}.st6{background:#e3efff!important;color:#235ba4!important}
+.garment50 .formGrid50{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.garment50 .formGrid50>div{min-width:0}
+.garment50 textarea{width:100%;min-height:75px;padding:12px;font:inherit;border:1px solid #cbd5cb;border-radius:12px;background:#fbfcf9;margin:5px 0 12px}
+.garment50 .preview50{max-width:210px;margin:12px auto}
+.file50{position:absolute;width:1px!important;height:1px!important;opacity:0;overflow:hidden;pointer-events:none}
+.photoActions50 label{display:inline-flex;align-items:center;justify-content:center;min-height:46px;flex:1 1 auto;cursor:pointer;border-radius:12px;background:#e0e9df;color:#244b3b;padding:10px;text-align:center;font-size:13px}
+.photoActions50 label:focus-within{outline:2px solid #286b18}
+.garment50 .actions{margin-top:12px}
+.garment50 .actions button{flex:1 1 auto}
+.note50{background:#f1f6ef;color:#355233;border-radius:12px;padding:12px;font-size:13px;margin:12px 0;line-height:1.45}
+.shStats50{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+.shStats50 button{border:2px solid transparent!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;text-align:left;min-width:0;padding:12px!important;border-radius:15px}
+.shStats50 button[aria-pressed=true]{border-color:currentColor!important}
+.shStats50 strong{font-size:27px;line-height:1}.shStats50 span{font-size:12px;line-height:1.3;overflow-wrap:anywhere}
+.shState50{margin:12px 0 4px}.shState50 select{margin:5px 0 0;font-weight:700}
+.shCard48 .shHead48 .shCount48{background:#f7f7f5;color:#435043}
+.shCard48 .actions{flex-wrap:wrap}
+.shCard48 .actions button{min-width:120px}
+#shStatusFilter50{margin:5px 0 8px}
+#shList .shCard48{border-left-color:#d6ded1}
+#shList .shCard48[data-state50="1"]{border-left-color:#daa03a}
+#shList .shCard48[data-state50="2"]{border-left-color:#4987cd}
+#shList .shCard48[data-state50="3"]{border-left-color:#4d9546}
+#printConfirm50:not([hidden]){background:#e8f3e7;border:1px solid #cfe5cb;padding:12px;border-radius:12px;margin:10px 0}
+#shReadyWrap50{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.4;margin:10px 0}
+@media(max-width:355px){.garment50 .detail50,.garment50 .formGrid50{grid-template-columns:1fr}.photo50{max-width:160px;margin:auto}}
+@media print{#printConfirm50{display:none!important}}

@@ -1,0 +1,5 @@
+const CACHE='cactus-moda-56-pwa-v1';
+const FILES=['./index.html','./manifest.json','./icon-192.png','./icon-512.png','./mejoras.js','./pedidos45.js?v=53','./pedidos45.css','./panel47.js?v=54','./panel47.css','./panel48.js?v=50','./panel48.css','./panel49.js?v=51','./panel49.css','./panel50.js?v=55','./panel51.js?v=52','./panel51.css','./panel50.css','./shelf0.png','./shelf1.png','./shelf2.png','./shelf3.png','./panel54.js?v=55','./panel54.css?v=54'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('cactus-moda-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin)return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match('./index.html')));return;}e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});
